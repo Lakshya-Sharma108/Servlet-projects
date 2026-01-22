@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;servlet_demo2/src/main/webapp/Images/ChatGPT Image Jan 2, 2026, 10_34_57 AM.png&apos; to &apos;image1.png&apos;" description="Rename resource &apos;ChatGPT Image Jan 2, 2026, 10_34_57 AM.png&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/webapp/Images/ChatGPT Image Jan 2, 2026, 10_34_57 AM.png" name="image1.png" stamp="1769055605283" updateReferences="true"/>
+</session>
